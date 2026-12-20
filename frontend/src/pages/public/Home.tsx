@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import {
-  Package,
   Truck,
   MapPin,
   ShieldCheck,
