@@ -1,46 +1,43 @@
 import { Link } from "react-router-dom";
-import {
-  Truck,
-  MapPin,
-  ShieldCheck,
-  ArrowRight,
-  Search,
-} from "lucide-react";
+import { Truck, MapPin, ShieldCheck, ArrowRight, Search } from "lucide-react";
 
 const Home = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Navigation */}
-      <nav className="flex items-center justify-between border-b border-purple-100 bg-white px-6 py-5 shadow-sm md:px-12">
-        <Link to="/" className="flex items-center gap-1">
+      <nav className="flex items-center justify-between border-b border-purple-100 bg-white px-3 py-3 shadow-sm sm:px-5 md:px-12 md:py-5">
+        {/* Logo and Brand Name */}
+        <Link to="/" className="flex shrink-0 items-center gap-1">
           <img
             src="/images/parceltrack-logo.png"
             alt="ParcelTrack Logo"
-            className="h-14 w-14 object-contain"
+            className="h-9 w-9 object-contain sm:h-11 sm:w-11 md:h-14 md:w-14"
           />
 
-          <h1 className="text-2xl font-extrabold tracking-tight text-purple-800">
+          <h1 className="whitespace-nowrap text-lg font-extrabold tracking-tight text-purple-800 sm:text-xl md:text-2xl">
             ParcelTrack
           </h1>
         </Link>
 
-        <div className="flex items-center gap-4 md:gap-8">
+        {/* Navigation Buttons */}
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3 md:gap-8">
           <Link
             to="/login"
-            className="font-semibold text-gray-700 transition hover:text-purple-700"
+            className="whitespace-nowrap text-sm font-semibold text-gray-700 transition hover:text-purple-700 sm:text-base"
           >
             Login
           </Link>
 
           <Link
             to="/register"
-            className="rounded-lg bg-purple-700 px-5 py-3 font-semibold text-white shadow-md transition hover:bg-purple-800"
+            className="whitespace-nowrap rounded-lg bg-purple-700 px-3 py-2 text-xs font-semibold text-white shadow-md transition hover:bg-purple-800 sm:px-4 sm:py-2.5 sm:text-sm md:px-5 md:py-3 md:text-base"
           >
             Get Started
           </Link>
         </div>
       </nav>
 
+      
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-gradient-to-br from-purple-50 via-white to-purple-100 px-6 py-16 md:px-12 md:py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-14 md:grid-cols-2">
